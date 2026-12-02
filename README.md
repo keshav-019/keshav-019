@@ -14,7 +14,7 @@
 
 ### About me
 
-- **Backend Developer at [MishiPay](https://mishipay.com)** (since Sep 2026), working in Python/Django on retail checkout and payments systems.
+- **Backend Developer at [MishiPay](https://mishipay.com)** (since Sep 2026), building Python/Django microservices on Microsoft Azure for retail checkout and payments, shipping client-facing features and overseeing CI/CD pipelines.
 - Previously a **Project Intern at Oracle Financial Services Software** (Jan – Jul 2026) on Oracle Aconex document-management workflows (Angular, Spring Boot, Oracle SQL, OCI).
 - Before that, **Software Engineer at Distronix** (Apr 2022 – May 2025, starting as an intern and embedded developer): Node.js/Express APIs, Docker, Linux deployments, PostgreSQL/MySQL/MongoDB, ESP32/Raspberry Pi firmware.
 - **M.Tech in AI & Data Science**, NIT Durgapur (2026).
@@ -25,12 +25,12 @@
 
 | Area | Technologies |
 | --- | --- |
-| Backend | Python, Django, Django REST Framework, Spring Boot, Node.js, REST, gRPC, Microservices |
+| Backend | Python, Django, Django REST Framework, FastAPI, Spring Boot, Node.js, NestJS, REST, gRPC, Microservices |
 | Frontend | TypeScript, React, Next.js, Angular, TanStack |
 | Systems | C++, C, Drogon, ONNX Runtime, OpenCV |
-| AI / ML | PyTorch, TensorFlow, Scikit-learn, NLP, Computer Vision, Edge ML |
+| AI / ML | LLM agents (LangGraph), PyTorch, TensorFlow, Scikit-learn, NLP, Computer Vision, Speech-to-text (Whisper), Edge ML |
 | IoT / Embedded | ESP32, ESP-IDF, Raspberry Pi |
-| DevOps & Cloud | Docker, Linux, CI/CD, Git, Oracle Cloud Infrastructure, Firebase |
+| DevOps & Cloud | Docker, Linux, CI/CD, Git, Microsoft Azure, Oracle Cloud Infrastructure, Firebase |
 | Data | PostgreSQL, MySQL, SQL |
 
 ### Open source
